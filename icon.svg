@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 100 100">
+  <rect width="100" height="100" fill="#0B0D10"/>
+  <path d="M26 50 A24 24 0 0 1 74 50" fill="none" stroke="#4BE3A0" stroke-width="1.8" opacity="1"/>
+  <path d="M26 50 A24 24 0 0 0 74 50" fill="none" stroke="#4FA3FF" stroke-width="1.8" opacity="1"/>
+  <path d="M17 50 A33 33 0 0 1 83 50" fill="none" stroke="#4BE3A0" stroke-width="1.6" opacity="0.7"/>
+  <path d="M17 50 A33 33 0 0 0 83 50" fill="none" stroke="#4FA3FF" stroke-width="1.6" opacity="0.7"/>
+  <path d="M8 50 A42 42 0 0 1 92 50" fill="none" stroke="#4BE3A0" stroke-width="1.4" opacity="0.45"/>
+  <path d="M8 50 A42 42 0 0 0 92 50" fill="none" stroke="#4FA3FF" stroke-width="1.4" opacity="0.45"/>
+  <g fill="#C9CDD2" transform="translate(49.66 51) scale(0.8333) translate(-51 -62)">
+    <path d="M31 62 L68 62 L73 56 L30 57.2 Z"/>
+    <rect x="37" y="53" width="22" height="4.5"/>
+    <path d="M42.9 53.6 L44 48.5 L48.5 48.5 L48.1 53.6 Z"/>
+    <path d="M52.5 53.6 L52.5 49 L57.5 49 L59.2 53.6 Z"/>
+    <path d="M54.2 49.6 L54.9 44.5 L56 44.5 L56.7 49.5 Z"/>
+    <rect x="53.3" y="42.3" width="4.6" height="2.6" rx="0.5"/>
+    <rect x="63" y="54.2" width="4" height="2.4" rx="0.6"/>
+    <rect x="66" y="54.9" width="3.5" height="0.9"/>
+  </g>
+  <rect y="48.5" width="100" height="3" fill="#EDEFF2"/>
+</svg>
